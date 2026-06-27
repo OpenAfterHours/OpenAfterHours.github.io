@@ -3,8 +3,9 @@
 Landing page for the [OpenAfterHours](https://github.com/OpenAfterHours) organisation.
 Live at <https://openafterhours.github.io>.
 
-Open-source tooling for the regulatory work that protects the public but rarely
-makes the slide deck — written by engineers, for engineers, in the small hours.
+Open-source tooling for the boring half of finance that protects the public but
+rarely makes the slide deck — written by engineers, for engineers, in the small
+hours.
 
 ## Projects
 
@@ -12,6 +13,7 @@ makes the slide deck — written by engineers, for engineers, in the small hours
 | --- | --- | --- |
 | [rwa_calculator](https://github.com/OpenAfterHours/rwa_calculator) | UK Credit Risk RWA engine for CRR (Basel 3.0) and Basel 3.1 (PRA PS1/26) — Standardised, F-IRB, A-IRB, Slotting. | Python · Polars · marimo |
 | [moonlit](https://github.com/OpenAfterHours/moonlit) | Bundles a uv-managed project (or whole workspace) into a single self-contained zipapp per PEP 441 — no installer, no host venv. | Python · uv · zipapp |
+| [mooring](https://github.com/OpenAfterHours/mooring) | Git-free marimo notebook sharing over the GitHub API — pull, edit and push shared notebooks with no git installed (just Python 3.12+), plus an opt-in AI copilot limited to schema and code, never your data. | Python · marimo · GitHub API |
 | [watchfire](https://github.com/OpenAfterHours/watchfire) | Static analysis for UK financial regulatory citations — annotate functions with CRR articles or PRA rules and check them in CI against a versioned rulebook snapshot. | Python · CRR · PRA Rulebook |
 
 ## This site
