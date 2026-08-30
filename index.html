@@ -79,7 +79,7 @@
   </header>
 
   <div class="t1-meta-strip">
-    <span><span class="pulse-dot"></span> 4 active repos</span>
+    <span><span class="pulse-dot"></span> 7 active repos</span>
     <span>licence <strong>Apache 2.0</strong></span>
     <span>since <strong>Q1 2026</strong></span>
     <span><strong>5,000+</strong> tests passing</span>
@@ -88,8 +88,8 @@
   </div>
 
   <section class="t1-projects" id="projects">
-    <div class="t1-section-title">/// what's in the repo</div>
-    <h2 class="t1-section-h2">Four tools, all <em>quietly serious</em> about the unglamorous plumbing.</h2>
+    <div class="t1-section-title">/// active projects</div>
+    <h2 class="t1-section-h2">Seven tools, all <em>quietly serious</em> about the unglamorous plumbing.</h2>
     <div class="t1-card-grid">
 
       <div class="t1-flip" tabindex="0">
@@ -244,6 +244,110 @@
         </div>
       </div>
 
+      <div class="t1-flip" tabindex="0">
+        <div class="t1-flip-inner">
+          <div class="t1-flip-face front">
+            <div class="t1-flip-icon">🧱</div>
+            <div class="t1-flip-name">OpenAfterHours / curfew</div>
+            <h3 class="t1-flip-title">Keep Imports Within Bounds</h3>
+            <p class="t1-flip-desc">A local-first Python dependency and module-boundary checker. Enforce architecture, verify declared dependencies, catch uv workspace leakage, and render the import graph entirely offline.</p>
+            <div class="t1-flip-tags">
+              <span class="t1-flip-tag">python</span>
+              <span class="t1-flip-tag">static-analysis</span>
+              <span class="t1-flip-tag">offline</span>
+              <span class="t1-flip-tag">dependency-graph</span>
+              <span class="t1-flip-tag">uv</span>
+            </div>
+            <span class="t1-flip-flipnote">hover for the live read-out</span>
+          </div>
+          <div class="t1-flip-face back">
+            <div class="t1-flip-back-head">
+              <span class="name">OpenAfterHours / curfew</span>
+              <div class="t1-flip-links">
+                <a class="gh-link" href="https://github.com/OpenAfterHours/curfew">github →</a>
+              </div>
+            </div>
+            <div class="t1-term">
+              <div class="t1-term-row"><span class="pr">$</span><span class="cmd">uv tool install curfew</span></div>
+              <div class="t1-term-row"><span class="pr">$</span><span class="cmd">curfew <span class="hl">check</span></span></div>
+              <div class="t1-term-row"><span class="out"><span class="gn">→</span> module boundaries       <span class="gn">ok</span></span></div>
+              <div class="t1-term-row"><span class="out"><span class="gn">→</span> external dependencies   <span class="gn">ok</span></span></div>
+              <div class="t1-term-row"><span class="pr">$</span><span class="cmd">curfew show <span class="yl">--mermaid</span> -o graph.md</span></div>
+              <div class="t1-term-row"><span class="out">wrote <span class="hl">graph.md</span> · <span class="gn">no network, no binaries</span></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="t1-flip" tabindex="0">
+        <div class="t1-flip-inner">
+          <div class="t1-flip-face front">
+            <div class="t1-flip-icon">📊</div>
+            <div class="t1-flip-name">OpenAfterHours / kedge</div>
+            <h3 class="t1-flip-title">Excel Processes, Made Reviewable</h3>
+            <p class="t1-flip-desc">Turn manual Excel processes into reproducible marimo notebooks. Analyse a workbook offline, agree a conversion plan, scaffold the runbook, and reconcile it against Excel&apos;s cached values.</p>
+            <div class="t1-flip-tags">
+              <span class="t1-flip-tag">python</span>
+              <span class="t1-flip-tag">excel</span>
+              <span class="t1-flip-tag">marimo</span>
+              <span class="t1-flip-tag">polars</span>
+              <span class="t1-flip-tag">reproducibility</span>
+            </div>
+            <span class="t1-flip-flipnote">hover for the live read-out</span>
+          </div>
+          <div class="t1-flip-face back">
+            <div class="t1-flip-back-head">
+              <span class="name">OpenAfterHours / kedge</span>
+              <div class="t1-flip-links">
+                <a class="gh-link" href="https://github.com/OpenAfterHours/kedge">github →</a>
+              </div>
+            </div>
+            <div class="t1-term">
+              <div class="t1-term-row"><span class="pr">$</span><span class="cmd">uv tool install kedge</span></div>
+              <div class="t1-term-row"><span class="pr">$</span><span class="cmd">kedge inspect <span class="yl">process.xlsx</span> --report report.html</span></div>
+              <div class="t1-term-row"><span class="out"><span class="gn">→</span> formula regions          <span class="hl">12</span></span></div>
+              <div class="t1-term-row"><span class="out"><span class="gn">→</span> findings                 <span class="hl">3</span></span></div>
+              <div class="t1-term-row"><span class="pr">$</span><span class="cmd">kedge plan <span class="hl">propose</span> process.xlsx</span></div>
+              <div class="t1-term-row"><span class="out">plan saved as draft · <span class="gn">review before scaffolding</span></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="t1-flip" tabindex="0">
+        <div class="t1-flip-inner">
+          <div class="t1-flip-face front">
+            <div class="t1-flip-icon">🤖</div>
+            <div class="t1-flip-name">OpenAfterHours / abeam</div>
+            <h3 class="t1-flip-title">One Window for AI Coding</h3>
+            <p class="t1-flip-desc">Host Claude Code, Codex, Copilot, or another CLI agent in a focused terminal UI, with live git status, file viewing, a shell, notes, and queued work beside the session.</p>
+            <div class="t1-flip-tags">
+              <span class="t1-flip-tag">rust</span>
+              <span class="t1-flip-tag">pty</span>
+              <span class="t1-flip-tag">ai-coding</span>
+              <span class="t1-flip-tag">git</span>
+              <span class="t1-flip-tag">terminal-ui</span>
+            </div>
+            <span class="t1-flip-flipnote">hover for the live read-out</span>
+          </div>
+          <div class="t1-flip-face back">
+            <div class="t1-flip-back-head">
+              <span class="name">OpenAfterHours / abeam</span>
+              <div class="t1-flip-links">
+                <a class="gh-link" href="https://github.com/OpenAfterHours/abeam">github →</a>
+              </div>
+            </div>
+            <div class="t1-term">
+              <div class="t1-term-row"><span class="pr">$</span><span class="cmd">uvx abeam</span></div>
+              <div class="t1-term-row"><span class="out"><span class="gn">→</span> hosting <span class="hl">claude</span> in a pty pane</span></div>
+              <div class="t1-term-row"><span class="out"><span class="gn">→</span> git · files · shell · notes  <span class="gn">ready</span></span></div>
+              <div class="t1-term-row"><span class="pr">$</span><span class="cmd">abeam <span class="yl">+codex</span></span></div>
+              <div class="t1-term-row"><span class="out">one workspace · <span class="gn">agent session in view</span></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -292,7 +396,7 @@
     </div>
     <div class="col-r">
       <div class="t1-foot-tag">Find us</div>
-      <div><a href="https://github.com/OpenAfterHours">github.com/OpenAfterHours</a> · <a href="https://github.com/OpenAfterHours/rwa_calculator">rwa_calculator</a> · <a href="https://github.com/OpenAfterHours/moonlit">moonlit</a> · <a href="https://github.com/OpenAfterHours/mooring">mooring</a> · <a href="https://github.com/OpenAfterHours/watchfire">watchfire</a></div>
+      <div><a href="https://github.com/OpenAfterHours">github.com/OpenAfterHours</a> · <a href="https://github.com/OpenAfterHours/rwa_calculator">rwa_calculator</a> · <a href="https://github.com/OpenAfterHours/moonlit">moonlit</a> · <a href="https://github.com/OpenAfterHours/mooring">mooring</a> · <a href="https://github.com/OpenAfterHours/watchfire">watchfire</a> · <a href="https://github.com/OpenAfterHours/curfew">curfew</a> · <a href="https://github.com/OpenAfterHours/kedge">kedge</a> · <a href="https://github.com/OpenAfterHours/abeam">abeam</a></div>
     </div>
   </footer>
 </div>

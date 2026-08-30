@@ -7,7 +7,7 @@ Open-source tooling for the boring half of finance that protects the public but
 rarely makes the slide deck — written by engineers, for engineers, in the small
 hours.
 
-## Projects
+## Active projects
 
 | Repo | What it does | Built with |
 | --- | --- | --- |
@@ -15,6 +15,9 @@ hours.
 | [moonlit](https://github.com/OpenAfterHours/moonlit) | Bundles a uv-managed project (or whole workspace) into a single self-contained zipapp per PEP 441 — no installer, no host venv. | Python · uv · zipapp |
 | [mooring](https://github.com/OpenAfterHours/mooring) | Git-free marimo notebook sharing over the GitHub API — pull, edit and push shared notebooks with no git installed (just Python 3.12+), plus an opt-in AI copilot limited to schema and code, never your data. | Python · marimo · GitHub API |
 | [watchfire](https://github.com/OpenAfterHours/watchfire) | Static analysis for UK financial regulatory citations — annotate functions with CRR articles or PRA rules and check them in CI against a versioned rulebook snapshot. | Python · CRR · PRA Rulebook |
+| [curfew](https://github.com/OpenAfterHours/curfew) | Local-first dependency and module-boundary checking for Python — enforce import architecture, validate declared dependencies, catch uv workspace leakage, and render offline dependency graphs. | Python · static analysis · uv |
+| [kedge](https://github.com/OpenAfterHours/kedge) | Turns manual Excel processes into reviewable, reproducible marimo notebooks — analyse, plan, scaffold, and reconcile a conversion against Excel&apos;s cached values. | Python · Excel · marimo · Polars |
+| [abeam](https://github.com/OpenAfterHours/abeam) | A focused terminal workspace for AI coding sessions — host Claude Code, Codex, Copilot, or another CLI agent alongside live git, files, shell, notes, and queued work. | Rust · PTY · terminal UI |
 
 ## This site
 
