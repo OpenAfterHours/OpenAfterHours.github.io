@@ -9,9 +9,11 @@ hours.
 
 ## Active projects
 
-| Repo | What it does | Built with |
+| Project | What it does | Built with |
 | --- | --- | --- |
 | [rwa_calculator](https://github.com/OpenAfterHours/rwa_calculator) | UK Credit Risk RWA engine for CRR (Basel 3.0) and Basel 3.1 (PRA PS1/26) — Standardised, F-IRB, A-IRB, Slotting. | Python · Polars · marimo |
+| [RWA Filer](https://openafterhours.github.io/rwa_calculator/rwa-filer/) · [PyPI](https://pypi.org/project/rwa-filer/) | Validate UK regulatory returns against published Bank of England rules and build XBRL filing packages. A standalone package in the RWA Calculator repository. | Python · Polars · XBRL |
+| [bothybook](https://github.com/OpenAfterHours/bothybook) | Give AI agents shared team memory in a synced folder. Save and find handovers, decisions and guidance, with citations back to the source files. | Python · MCP · Markdown |
 | [moonlit](https://github.com/OpenAfterHours/moonlit) | Bundles a uv-managed project (or whole workspace) into a single self-contained zipapp per PEP 441 — no installer, no host venv. | Python · uv · zipapp |
 | [mooring](https://github.com/OpenAfterHours/mooring) | Git-free marimo notebook sharing over the GitHub API — pull, edit and push shared notebooks with no git installed (just Python 3.12+), plus an opt-in AI copilot limited to schema and code, never your data. | Python · marimo · GitHub API |
 | [watchfire](https://github.com/OpenAfterHours/watchfire) | Static analysis for UK financial regulatory citations — annotate functions with CRR articles or PRA rules and check them in CI against a versioned rulebook snapshot. | Python · CRR · PRA Rulebook |
